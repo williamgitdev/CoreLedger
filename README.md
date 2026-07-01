@@ -95,3 +95,7 @@ O pacote `Microsoft.AspNetCore.OpenApi` 10.0.9 traz transitivamente `Microsoft.O
 ## Suporte
 
 Duvidas ou sugestoes? Abra uma issue no repositorio.
+
+## Licenca
+
+Projeto pessoal para fins de portfolio.
