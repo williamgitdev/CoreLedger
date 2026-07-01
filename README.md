@@ -91,3 +91,7 @@ Fora de escopo deliberadamente nesta primeira versão:
 ## Nota sobre dependências
 
 O pacote `Microsoft.AspNetCore.OpenApi` 10.0.9 traz transitivamente `Microsoft.OpenApi` 2.0.0, que tem um aviso de vulnerabilidade conhecida (NU1903). Ainda não há uma versão mais recente do `Microsoft.AspNetCore.OpenApi` disponível que resolva isso; vale revisitar quando a Microsoft publicar uma atualização.
+
+## Suporte
+
+Duvidas ou sugestoes? Abra uma issue no repositorio.
